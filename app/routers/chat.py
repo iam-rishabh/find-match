@@ -10,4 +10,4 @@ async def chat(req: ChatRequest) -> ChatResponse:
     if not req.messages:
         raise HTTPException(status_code=400, detail="messages mmust not be empty")
     
-    return awai orchestrator.run(req.messages)
+    return await orchestrator.run(req.messages)
